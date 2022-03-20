@@ -21,3 +21,13 @@ git switch main
 # Push only folder './back' on main branch to remote heroku
 git subtree push -P back heroku main
 ```
+
+# Reset a Git Repository
+
+⚠️⚡ *Resetting the Git repository deletes all source code and Git history, so make sure you have another copy of the repository first.* ⚡⚠️ 
+
+To reset or purge an app’s Heroku Git repository, use the heroku-repo CLI plugin:
+```bash
+heroku plugins:install heroku-repo
+heroku repo:reset --app appname
+```
